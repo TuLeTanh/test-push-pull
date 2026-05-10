@@ -892,3 +892,4 @@
   }
 
   MS.FeaturesPage = FeaturesPage;
+}());
